@@ -1,0 +1,11 @@
+br\com\lexapp\api\LexappBackendApplication.class
+br\com\lexapp\api\controller\AuthController.class
+br\com\lexapp\api\model\Endereco.class
+br\com\lexapp\api\config\SecurityConfig.class
+br\com\lexapp\api\controller\ClienteController.class
+br\com\lexapp\api\repository\ClienteRepository.class
+br\com\lexapp\api\model\Cliente.class
+br\com\lexapp\api\repository\AdvogadoRepository.class
+br\com\lexapp\api\dto\LoginRequest.class
+br\com\lexapp\api\controller\AdvogadoController.class
+br\com\lexapp\api\model\Advogado.class
